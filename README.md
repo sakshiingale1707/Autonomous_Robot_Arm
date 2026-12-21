@@ -6,7 +6,10 @@ A ROS 2 robotic arm simulation and motion-planning project containing the robot 
 
 ![Robotic arm simulation in RViz](media/robotic-arm-demo.gif)
 
-**[Watch the full demonstration video](media/robotic-arm-demo.mp4)**
+### full demonstration video
+
+https://github.com/user-attachments/assets/167dc8bd-f7b7-49f1-980f-9afd1778ea9b
+
 
 The demonstration shows the MoveIt/RViz simulation starting and the arm moving through planned poses. This is a software simulation recording, not a physical-robot demonstration.
 
